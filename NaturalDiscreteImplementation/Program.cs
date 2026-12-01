@@ -21,7 +21,6 @@ class VNNumber
         {
             hash ^= x.GetHashCode();
         }
-
         return hash;
     }
     // The 2 overrides effectively make it so that one instance of 6 in this and another instance of 6 equal each other 
@@ -233,7 +232,7 @@ class Program
         VNNumber m = VNNumber.Zero();
         string WantedFunc = "";
         bool Continue = true;
-        
+
         while (Continue)
         {
             Console.WriteLine("0. Add \n1. Sub \n2. Multiply \n3. Divide \n4. Mod \n5. Factorial \n6. Exponent \n7. Quit");
