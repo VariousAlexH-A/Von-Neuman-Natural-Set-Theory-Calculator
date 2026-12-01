@@ -1,0 +1,14 @@
+C:\Users\alexh\.vscode\C#\myTestFile\bin\Debug\net10.0\myTestFile.exe
+C:\Users\alexh\.vscode\C#\myTestFile\bin\Debug\net10.0\myTestFile.deps.json
+C:\Users\alexh\.vscode\C#\myTestFile\bin\Debug\net10.0\myTestFile.runtimeconfig.json
+C:\Users\alexh\.vscode\C#\myTestFile\bin\Debug\net10.0\myTestFile.dll
+C:\Users\alexh\.vscode\C#\myTestFile\bin\Debug\net10.0\myTestFile.pdb
+C:\Users\alexh\.vscode\C#\myTestFile\obj\Debug\net10.0\myTestFile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexh\.vscode\C#\myTestFile\obj\Debug\net10.0\myTestFile.AssemblyInfoInputs.cache
+C:\Users\alexh\.vscode\C#\myTestFile\obj\Debug\net10.0\myTestFile.AssemblyInfo.cs
+C:\Users\alexh\.vscode\C#\myTestFile\obj\Debug\net10.0\myTestFile.csproj.CoreCompileInputs.cache
+C:\Users\alexh\.vscode\C#\myTestFile\obj\Debug\net10.0\myTestFile.dll
+C:\Users\alexh\.vscode\C#\myTestFile\obj\Debug\net10.0\refint\myTestFile.dll
+C:\Users\alexh\.vscode\C#\myTestFile\obj\Debug\net10.0\myTestFile.pdb
+C:\Users\alexh\.vscode\C#\myTestFile\obj\Debug\net10.0\myTestFile.genruntimeconfig.cache
+C:\Users\alexh\.vscode\C#\myTestFile\obj\Debug\net10.0\ref\myTestFile.dll

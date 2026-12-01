@@ -1,0 +1,14 @@
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\bin\Debug\net10.0\NaturalDiscreteImplementation.exe
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\bin\Debug\net10.0\NaturalDiscreteImplementation.deps.json
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\bin\Debug\net10.0\NaturalDiscreteImplementation.runtimeconfig.json
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\bin\Debug\net10.0\NaturalDiscreteImplementation.dll
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\bin\Debug\net10.0\NaturalDiscreteImplementation.pdb
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\obj\Debug\net10.0\NaturalDiscreteImplementation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\obj\Debug\net10.0\NaturalDiscreteImplementation.AssemblyInfoInputs.cache
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\obj\Debug\net10.0\NaturalDiscreteImplementation.AssemblyInfo.cs
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\obj\Debug\net10.0\NaturalDiscreteImplementation.csproj.CoreCompileInputs.cache
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\obj\Debug\net10.0\NaturalDiscreteImplementation.dll
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\obj\Debug\net10.0\refint\NaturalDiscreteImplementation.dll
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\obj\Debug\net10.0\NaturalDiscreteImplementation.pdb
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\obj\Debug\net10.0\NaturalDiscreteImplementation.genruntimeconfig.cache
+C:\Users\alexh\.vscode\C#\NaturalDiscreteImplementation\obj\Debug\net10.0\ref\NaturalDiscreteImplementation.dll
